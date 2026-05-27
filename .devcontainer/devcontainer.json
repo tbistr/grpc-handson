@@ -1,0 +1,14 @@
+{
+    "name": "golang-vsode-devcontainer1.22",
+    "build": {
+        "dockerfile": "Dockerfile"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "golang.Go"
+            ]
+        }
+    },
+    "remoteUser": "vscode"
+}
